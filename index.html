@@ -1,0 +1,2934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+ <link rel="icon" type="image/png" href="assets/fav.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SD6LMF2QNT"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-SD6LMF2QNT'); </script>
+    
+    <!-- Zoho Page Sense -->
+    <script src="https://cdn.pagesense.io/js/payyourselffirst/708812cea7fe44e1a140cbbdecc1c369.js"></script>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Support Package - Reduce Taxes, Increase Take-Home Pay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script async src="https://js.stripe.com/v3/pricing-table.js"></script>
+    
+    <!-- Google Translate Scripts -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement(
+                {pageLanguage: 'en', includedLanguages: 'es', layout: google.translate.TranslateElement.InlineLayout.SIMPLE},
+                'google_translate_element'
+            );
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    
+    <style>
+        /* Google Translate Widget Styling - EXACTLY like google-translate.html */
+        .google-translate-widget {
+            background: white;
+            padding: 10px 0;
+            text-align: center;
+            width: 100%;
+            z-index: 1001;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .goog-te-banner-frame {
+            display: none !important;
+        }
+
+        body > .goog-te-banner-frame {
+            display: none !important;
+        }
+
+        .goog-te-menu-value span {
+            color: var(--text-dark) !important;
+        }
+
+        .goog-te-menu-value {
+            border: none !important;
+        }
+
+        .goog-te-gadget {
+            font-family: inherit !important;
+        }
+
+        .goog-te-gadget-simple {
+            background: transparent !important;
+            border: none !important;
+            padding: 0 !important;
+        }
+
+        /* White background for header area - EXACTLY like google-translate.html */
+        .header-area {
+            background: white;
+            padding: 15px 0;
+            position: relative;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            /* Removed fixed positioning to make it non-sticky */
+            position: relative;
+            top: 0;
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 70px; /* Increased to match google-translate.html */
+            width: auto;
+            max-width: 100%;
+        }
+
+        :root {
+            --primary: #1dab61;
+            --primary-dark: #168f4f;
+            --primary-light: #4acf85;
+            --accent: #D4AF37;
+            --accent-light: #e8c76a;
+            --text-dark: #1a1a1a;
+            --text-light: #6B7280;
+            --bg-light: #e8f0ed;
+            --bg-lighter: #f0f5f3;
+            --border: #d1ddd8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section - Adjusted margins */
+        .hero {
+            margin-top: 20px; /* Reduced since header is not fixed */
+            background: linear-gradient(135deg, var(--bg-light) 0%, var(--bg-lighter) 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 60px 40px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.08) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(29, 171, 97, 0.08) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Mobile: image first, then text */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .hero-image {
+                order: -1; /* Move image to top on mobile */
+            }
+        }
+
+        .hero-text h1 {
+            font-size: 52px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+            letter-spacing: -1.5px;
+        }
+
+        .hero-text h1 .highlight {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-text .subheadline {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .hero-services {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin: 25px 0;
+        }
+
+        .service-badge {
+            background: white;
+            border: 2px solid var(--border);
+            padding: 12px 16px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+        }
+
+        .service-badge:hover {
+            border-color: var(--accent);
+            transform: translateX(3px);
+        }
+
+        .service-badge i {
+            font-size: 20px;
+            color: var(--accent);
+        }
+
+        .service-badge span {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .cta-btn-large {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            padding: 16px 32px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+            text-align: center;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .cta-btn-large:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            border: 4px solid white;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            background: var(--primary);
+            padding: 20px 40px;
+        }
+
+        .trust-bar-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+        }
+
+        .trust-item i {
+            font-size: 24px;
+            color: var(--accent);
+        }
+
+        .trust-item span {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* Hook Section */
+        .hook-section {
+            padding: 60px 40px;
+            background: white;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .hook-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hook-image {
+            width: 100%;
+            height: 450px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+            border: 4px solid var(--border);
+        }
+
+        .hook-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hook-text h2 {
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .hook-text p {
+            font-size: 17px;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        .hook-list {
+            list-style: none;
+            margin: 20px 0;
+            padding-left: 0;
+        }
+
+        .hook-list li {
+            font-size: 17px;
+            color: var(--text-light);
+            margin-bottom: 10px;
+            padding-left: 24px;
+            position: relative;
+        }
+
+        .hook-list li:before {
+            content: "•";
+            color: var(--accent);
+            font-size: 24px;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        /* Problem Section - Fixed alignment */
+        .problem-section {
+            padding: 60px 40px;
+            background: var(--bg-light);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+            width: 100%;
+        }
+
+        .section-header h2 {
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+
+        .section-header p {
+            font-size: 18px;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Problem cards grid - Fixed for better alignment */
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+            justify-items: center;
+        }
+
+        .problem-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s;
+            width: 100%;
+            max-width: 300px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .problem-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .problem-icon i {
+            font-size: 36px;
+            color: white;
+        }
+
+        .problem-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+            width: 100%;
+        }
+
+        /* Solution Section - Two column layout with image */
+        .solution-section {
+            padding: 60px 40px;
+            background: white;
+        }
+
+        .solution-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .solution-text h2 {
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .solution-text p {
+            font-size: 17px;
+            color: var(--text-light);
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        .solution-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .solution-feature {
+            background: var(--bg-lighter);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+            transition: all 0.3s;
+        }
+
+        .solution-feature:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+        }
+
+        .solution-feature i {
+            font-size: 24px;
+            color: var(--accent);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .solution-feature span {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .solution-image {
+            width: 100%;
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+            border: 4px solid var(--border);
+        }
+
+        .solution-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* What You Get Section - Center aligned cards with last card centered */
+        .services-section {
+            padding: 60px 40px;
+            background: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Center the last card when there's an odd number */
+        .services-grid .service-card:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+            max-width: 450px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 20px;
+            padding: 35px;
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+        }
+
+        .service-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 18px;
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 6px 18px rgba(212, 175, 55, 0.3);
+        }
+
+        .service-icon i {
+            font-size: 28px;
+            color: white;
+        }
+
+        .service-header h3 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .service-card p {
+            font-size: 15px;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* Social Proof Section */
+        .testimonials-section {
+            padding: 60px 40px;
+            background: white;
+        }
+
+        .testimonials-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .testimonials-container h2 {
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 40px;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .testimonial-placeholder {
+            background: var(--bg-lighter);
+            border: 2px solid var(--border);
+            border-radius: 20px;
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .testimonial-placeholder i {
+            font-size: 60px;
+            color: var(--accent);
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .testimonial-placeholder p {
+            font-size: 18px;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+            font-style: italic;
+        }
+
+        /* Why Now Section */
+        .urgency-section {
+            padding: 60px 40px;
+            background: var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .urgency-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(212, 175, 55, 0.15) 0%, transparent 60%);
+        }
+
+        .urgency-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .urgency-content h2 {
+            font-size: 38px;
+            font-weight: 900;
+            color: white;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .urgency-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .urgency-item {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .urgency-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .urgency-item i {
+            font-size: 42px;
+            color: var(--accent);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .urgency-item h4 {
+            font-size: 18px;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .urgency-item p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .urgency-closing {
+            margin-top: 40px;
+        }
+
+        .urgency-closing p {
+            font-size: 20px;
+            color: white;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        /* Pricing Section - Two column layout with image */
+        .pricing-section {
+            padding: 60px 40px;
+            background: var(--bg-lighter);
+        }
+
+        .pricing-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .pricing-content {
+            text-align: left;
+        }
+
+        .pricing-image {
+            width: 100%;
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+            border: 4px solid var(--border);
+        }
+
+        .pricing-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .pricing-badge {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 8px 22px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 20px;
+        }
+
+        .pricing-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+        }
+
+        .pricing-header p {
+            font-size: 17px;
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+
+        .price-display {
+            text-align: center;
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            max-width: 400px;
+            border: 2px solid var(--border);
+        }
+
+        .price-amount {
+            font-size: 64px;
+            font-weight: 900;
+            color: var(--primary);
+            line-height: 1;
+        }
+
+        .price-period {
+            font-size: 18px;
+            color: var(--text-light);
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        .features-list {
+            list-style: none;
+            margin: 30px 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            text-align: left;
+        }
+
+        .features-list li {
+            font-size: 15px;
+            color: var(--text-dark);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .features-list li i {
+            font-size: 18px;
+            color: var(--accent);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .callout-box {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 25px 0;
+            text-align: left;
+        }
+
+        .callout-box h4 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .callout-box h4 i {
+            font-size: 22px;
+            color: var(--accent);
+        }
+
+        .callout-box ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+
+        .callout-box li {
+            font-size: 14px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .callout-box li i {
+            font-size: 14px;
+            color: var(--accent);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .pricing-ctas {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 30px;
+            max-width: 500px;
+        }
+
+        /* Stripe Pricing Table Standalone Section */
+        .stripe-section {
+            padding: 60px 40px;
+            background: white;
+            text-align: center;
+        }
+
+        .stripe-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .stripe-container h2 {
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .stripe-container p {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Stripe Pricing Table Container */
+        .stripe-pricing-container {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin: 40px auto;
+        }
+
+        /* Business Support Package Value Comparison Table */
+        .value-comparison-section {
+            padding: 60px 40px;
+            background: white;
+        }
+
+        .value-comparison-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .value-comparison-table {
+            width: 100%;
+            min-width: 650px;
+            border-collapse: collapse;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+            background: white;
+            border: 2px solid var(--border);
+        }
+
+        .value-comparison-table thead {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+        }
+
+        .value-comparison-table th {
+            padding: 20px;
+            text-align: left;
+            font-weight: 700;
+            font-size: 16px;
+            border-bottom: 2px solid var(--primary-dark);
+        }
+
+        .value-comparison-table th:first-child {
+            width: 50%;
+        }
+
+        .value-comparison-table th:nth-child(2),
+        .value-comparison-table th:nth-child(3) {
+            width: 25%;
+            text-align: center;
+        }
+
+        .value-comparison-table tbody tr {
+            border-bottom: 1px solid var(--border);
+            transition: background-color 0.3s;
+        }
+
+        .value-comparison-table tbody tr:hover {
+            background-color: var(--bg-lighter);
+        }
+
+        .value-comparison-table td {
+            padding: 18px 20px;
+            font-size: 15px;
+            vertical-align: top;
+        }
+
+        .value-comparison-table td:first-child {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .value-comparison-table td:nth-child(2) {
+            color: var(--text-light);
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .value-comparison-table td:nth-child(3) {
+            text-align: center;
+        }
+
+        .check-mark {
+            color: var(--accent);
+            font-size: 20px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .savings-note {
+            font-size: 12px;
+            color: var(--text-light);
+            font-style: italic;
+            display: block;
+            margin-top: 4px;
+            font-weight: normal;
+            line-height: 1.4;
+        }
+
+        .total-value-row {
+            background: linear-gradient(135deg, var(--bg-light), var(--bg-lighter));
+            border-top: 3px solid var(--accent);
+        }
+
+        .total-value-row td {
+            font-weight: 800 !important;
+            font-size: 18px !important;
+            padding: 25px 20px !important;
+            vertical-align: middle;
+        }
+
+        .total-value-row .highlight {
+            color: var(--accent);
+        }
+
+        .your-cost-row {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-bottom: none;
+        }
+
+        .your-cost-row td {
+            font-weight: 800 !important;
+            font-size: 22px !important;
+            padding: 30px 20px !important;
+            color: var(--primary) !important;
+            vertical-align: middle;
+        }
+
+        .value-footnotes {
+            background: var(--bg-lighter);
+            border-radius: 12px;
+            padding: 25px;
+            border: 2px solid var(--border);
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .value-footnotes p {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .value-footnotes p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Mobile cards for comparison table - Improved version */
+        .value-comparison-cards {
+            display: none;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .value-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .value-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .value-card-title {
+            font-weight: 700;
+            color: var(--text-dark);
+            font-size: 16px;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .value-card-market-price {
+            color: var(--text-light);
+            font-weight: 600;
+            font-size: 14px;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .value-card-included {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent);
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .value-card-note {
+            font-size: 12px;
+            color: var(--text-light);
+            font-style: italic;
+            margin-top: 5px;
+            line-height: 1.4;
+        }
+
+        .value-card-total {
+            background: linear-gradient(135deg, var(--bg-light), var(--bg-lighter));
+            border: 3px solid var(--accent);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .value-card-total-title {
+            font-weight: 700;
+            color: var(--text-dark);
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .value-card-your-cost {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border: 2px solid var(--primary);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .value-card-your-cost-title {
+            font-weight: 700;
+            color: var(--text-dark);
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .value-card-highlight {
+            color: var(--accent);
+            font-weight: 800;
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        .value-card-your-cost .value-card-highlight {
+            color: var(--primary);
+            font-size: 24px;
+        }
+
+        /* Product Cards Section - Two column layout - FIXED for mobile */
+        .product-cards-section {
+            padding: 60px 40px;
+            background: white;
+        }
+
+        .product-cards-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .product-cards-intro {
+            text-align: left;
+            margin-bottom: 0;
+        }
+
+        .product-cards-intro h2 {
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+
+        .product-cards-intro p {
+            font-size: 17px;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .product-cards-image {
+            width: 100%;
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+            border: 4px solid var(--border);
+        }
+
+        .product-cards-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Featured Product Card (Business Support Package) - Center aligned text */
+        .featured-product-card {
+            background: linear-gradient(135deg, var(--bg-light), var(--bg-lighter));
+            border: 3px solid var(--accent);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+            grid-column: 1 / -1;
+            text-align: center; /* Center aligned text */
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--accent);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .featured-product-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            align-items: center;
+            text-align: center;
+        }
+
+        .product-title {
+            font-size: 32px;
+            font-weight: 900;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+
+        .product-subtitle {
+            font-size: 18px;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .product-description {
+            font-size: 16px;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 25px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .product-price {
+            font-size: 48px;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 30px;
+            line-height: 1;
+        }
+
+        .product-price span {
+            font-size: 18px;
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        /* Standard Product Cards */
+        .standard-product-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            grid-column: 1 / -1;
+        }
+
+        .standard-product-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 16px;
+            padding: 30px;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .standard-product-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .standard-product-card h3 {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+
+        .standard-product-card .product-subtitle {
+            font-size: 16px;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .standard-product-card .product-description {
+            font-size: 15px;
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .standard-product-card .product-price {
+            font-size: 36px;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 25px;
+            line-height: 1;
+        }
+
+        .standard-product-card .product-price span {
+            font-size: 16px;
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        .product-cta {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            padding: 14px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+            width: 100%;
+        }
+
+        .product-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 60px 40px;
+            background: white;
+        }
+
+        .faq-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 15px;
+            border-radius: 12px;
+            overflow: hidden;
+            background: var(--bg-lighter);
+            border: 2px solid var(--border);
+            transition: all 0.3s;
+        }
+
+        .faq-item:hover {
+            border-color: var(--accent);
+        }
+
+        .faq-question {
+            padding: 22px 26px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--text-dark);
+            transition: all 0.3s;
+        }
+
+        .faq-question:hover {
+            color: var(--primary);
+        }
+
+        .faq-question-text {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq-question-text i {
+            color: var(--accent);
+            font-size: 20px;
+        }
+
+        .faq-question .toggle-icon {
+            transition: transform 0.3s;
+            color: var(--accent);
+            font-size: 18px;
+        }
+
+        .faq-item.active .toggle-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 0 26px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-answer.active {
+            padding: 0 26px 22px;
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            font-size: 15px;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* Trust Bar 2 */
+        .trust-bar-2 {
+            background: var(--bg-light);
+            padding: 40px;
+        }
+
+        .trust-bar-2-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .trust-item-2 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-dark);
+            text-align: center;
+        }
+
+        .trust-item-2 i {
+            font-size: 32px;
+            color: var(--accent);
+        }
+
+        .trust-item-2 span {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* Final CTA */
+        .final-cta-section {
+            padding: 60px 40px;
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .final-cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(212, 175, 55, 0.15) 0%, transparent 60%);
+        }
+
+        .final-cta-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .final-cta-content h2 {
+            font-size: 42px;
+            font-weight: 900;
+            color: white;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .final-cta-content > p {
+            font-size: 19px;
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: 35px;
+        }
+
+        .final-ctas {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            margin: 0 auto 30px;
+        }
+
+        .affiliate-note {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 15px;
+            font-style: italic;
+        }
+
+        /* Footer */
+        footer {
+            padding: 50px 40px 30px;
+            background: white;
+            border-top: 2px solid var(--border);
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .footer-logo img {
+            height: 30px;
+            width: auto;
+            max-width: 100%;
+        }
+
+        .footer-disclosure {
+            background: var(--bg-lighter);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .footer-disclosure h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .footer-disclosure p {
+            font-size: 13px;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .footer-disclosure p:last-child {
+            margin-bottom: 0;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .copyright {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 13px;
+        }
+
+        /* CTA Button */
+        .cta-btn {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            padding: 10px 26px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .hero-content {
+                gap: 40px;
+            }
+            
+            .hero-text h1 {
+                font-size: 42px;
+            }
+            
+            .section-header h2,
+            .hook-text h2,
+            .urgency-content h2,
+            .final-cta-content h2,
+            .product-cards-intro h2,
+            .solution-text h2 {
+                font-size: 36px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .hero-content,
+            .hook-content,
+            .solution-content,
+            .pricing-container,
+            .product-cards-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .services-grid,
+            .problem-grid,
+            .urgency-grid,
+            .features-list,
+            .solution-features,
+            .standard-product-cards,
+            .callout-box ul {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-services {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: 38px;
+            }
+            
+            .trust-bar-2-content {
+                gap: 20px;
+            }
+
+            .hero-image {
+                order: -1;
+            }
+
+            .pricing-content {
+                order: 2;
+            }
+
+            .pricing-image {
+                order: 1;
+            }
+
+            /* FIXED: Product Cards Section - Mobile rearrangement */
+            .product-cards-container {
+                display: flex;
+                flex-direction: column;
+            }
+            
+            /* Image comes first */
+            .product-cards-image {
+                order: 1;
+                margin-bottom: 40px;
+            }
+            
+            /* Text/intro comes second */
+            .product-cards-intro {
+                order: 2;
+                margin-bottom: 40px;
+            }
+            
+            /* Featured product card comes third */
+            .featured-product-card {
+                order: 3;
+                margin-bottom: 40px;
+            }
+            
+            /* Standard product cards come fourth */
+            .standard-product-cards {
+                order: 4;
+            }
+
+            .services-grid .service-card:last-child:nth-child(odd) {
+                grid-column: 1;
+                max-width: 100%;
+                margin: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-text h1,
+            .section-header h2,
+            .hook-text h2,
+            .urgency-content h2,
+            .final-cta-content h2,
+            .product-cards-intro h2,
+            .solution-text h2 {
+                font-size: 32px;
+            }
+            
+            .hero-text .subheadline,
+            .section-header p,
+            .hook-text p,
+            .product-cards-intro p,
+            .solution-text p {
+                font-size: 16px;
+            }
+            
+            .service-badge span,
+            .trust-item span,
+            .urgency-item p,
+            .footer-links a {
+                font-size: 13px;
+            }
+            
+            .price-amount {
+                font-size: 52px;
+            }
+            
+            .service-card,
+            .problem-card,
+            .featured-product-card,
+            .standard-product-card {
+                padding: 25px;
+            }
+            
+            .hero-image,
+            .hook-image,
+            .solution-image,
+            .pricing-image,
+            .product-cards-image {
+                height: 350px;
+            }
+            
+            .trust-bar-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .trust-bar-2-content {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            /* Problem cards grid - Mobile responsive */
+            .problem-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+
+            .product-title {
+                font-size: 28px;
+            }
+
+            .standard-product-card h3 {
+                font-size: 22px;
+            }
+
+            .featured-product-content {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            /* Show mobile cards for comparison table */
+            .value-comparison-table {
+                display: none;
+            }
+            
+            .value-comparison-cards {
+                display: grid;
+            }
+
+            .featured-badge {
+                position: relative;
+                top: auto;
+                right: auto;
+                margin-bottom: 20px;
+                display: inline-block;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero,
+            .hook-section,
+            .problem-section,
+            .solution-section,
+            .services-section,
+            .testimonials-section,
+            .urgency-section,
+            .pricing-section,
+            .value-comparison-section,
+            .faq-section,
+            .final-cta-section,
+            .trust-bar,
+            .product-cards-section,
+            .trust-bar-2,
+            .stripe-section {
+                padding: 40px 20px;
+            }
+
+            .header-container {
+                padding: 10px 20px;
+            }
+            
+            .hero-text h1 {
+                font-size: 28px;
+            }
+            
+            .section-header h2,
+            .product-cards-intro h2 {
+                font-size: 28px;
+            }
+            
+            .hero-services {
+                grid-template-columns: 1fr;
+            }
+            
+            .service-badge {
+                padding: 10px 14px;
+            }
+            
+            .cta-btn-large,
+            .product-cta {
+                padding: 14px 20px;
+            }
+            
+            .hero-image,
+            .hook-image,
+            .solution-image,
+            .pricing-image,
+            .product-cards-image {
+                height: 300px;
+            }
+            
+            .price-amount {
+                font-size: 44px;
+            }
+            
+            .footer-disclosure {
+                padding: 20px;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            /* Problem cards grid - Small mobile */
+            .problem-grid {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+            }
+
+            .featured-product-card {
+                padding: 25px;
+            }
+
+            .product-price {
+                font-size: 36px;
+            }
+
+            .standard-product-card .product-price {
+                font-size: 28px;
+            }
+
+            .standard-product-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-text h1 {
+                font-size: 24px;
+            }
+            
+            .section-header h2,
+            .product-cards-intro h2 {
+                font-size: 24px;
+            }
+            
+            .hero-text .subheadline {
+                font-size: 15px;
+            }
+            
+            .cta-btn {
+                padding: 8px 20px;
+                font-size: 13px;
+            }
+            
+            .price-amount {
+                font-size: 36px;
+            }
+
+            .product-title {
+                font-size: 24px;
+            }
+
+            .standard-product-card h3 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Google Translate Widget - EXACTLY like google-translate.html -->
+    <div id="google_translate_element" class="google-translate-widget"></div>
+
+    <!-- White Header Area with Logo - EXACTLY like google-translate.html -->
+    <div class="header-area">
+        <div class="header-container">
+            <div class="logo">
+                <img src="assets/PYF Logo_280 x 90.png" alt="Pay Yourself First Logo">
+            </div>
+            <button class="cta-btn" onclick="window.location.href='#pricing'">Get Started</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1><span class="highlight">Reduce Your Taxes.</span> Increase Your Take-Home Pay. Strengthen Your Financial Future.</h1>
+                <p class="subheadline">Pay Yourself First Business Support Package gives you the expert tax, legal, and business support you need to operate a business if you choose to, reduce your taxes to the legal minimum, and improve your financial position. If you choose, you may also enroll in the Pay Yourself affiliate program at no cost.</p>
+                
+                <div class="hero-services">
+                    <div class="service-badge">
+                        <i class="fas fa-balance-scale"></i>
+                        <span>Tax & Legal Support</span>
+                    </div>
+                    <div class="service-badge">
+                        <i class="fas fa-tools"></i>
+                        <span>Business Tools & Training</span>
+                    </div>
+                    <div class="service-badge">
+                        <i class="fas fa-tags"></i>
+                        <span>Discount Savings Platform</span>
+                    </div>
+                    <div class="service-badge">
+                        <i class="fas fa-handshake"></i>
+                        <span>Optional Affiliate Enrollment</span>
+                    </div>
+                    <div class="service-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span>No Experience Required</span>
+                    </div>
+                    <div class="service-badge">
+                        <i class="fas fa-info-circle"></i>
+                        <span>BSP is Not a Business Opportunity</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta-group">
+                    <button class="cta-btn-large" onclick="window.location.href='#pricing'">
+                        <i class="fas fa-rocket"></i>
+                        <span>Get Started</span>
+                    </button>
+                </div>
+            </div>
+           <div class="hero-image">
+    <img src="/assets/Image_1.webp" alt="Financial Planning">
+</div>
+        </div>
+    </section>
+
+    <!-- Trust Bar 1 -->
+    <section class="trust-bar">
+        <div class="trust-bar-content">
+            <div class="trust-item">
+                <i class="fas fa-calendar-check"></i>
+                <span>Serving since 2011</span>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-map-marked-alt"></i>
+                <span>Operating in 46 states</span>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-check-double"></i>
+                <span>Built around IRS Rules & Guidelines</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hook Section -->
+    <section class="hook-section" id="hook">
+        <div class="container">
+            <div class="hook-content">
+                <div class="hook-image">
+                    <img src="/assets/Image_2.jpg" alt="Financial Planning">
+                </div>
+                <div class="hook-text">
+                    <h2>Most people pay more in taxes than they legally need to — simply because no one ever taught them the rules.</h2>
+                    <p>Each year:</p>
+                    <ul class="hook-list">
+                        <li>Millions of taxpayers receive refunds that represent their own money that they overpaid</li>
+                        <li>Many families struggle with rising costs while unintentionally overpaying their taxes</li>
+                        <li>Very few understand the power of tax deductions and how to use them</li>
+                    </ul>
+                    <p><strong>PYF's Business Support Package helps you understand and apply the tax laws that can increase your take-home pay—ethically and legally.</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section - Fixed alignment -->
+    <section class="problem-section" id="problem">
+        <div class="container">
+            <div class="section-header">
+                <h2>Today's Financial Reality Is Challenging</h2>
+            </div>
+            
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-arrow-trend-up"></i>
+                    </div>
+                    <h3>Cost of Living Rising</h3>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3>Stagnant Paychecks</h3>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3>Heavy Tax Burdens</h3>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Strained Savings</h3>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3>Lack of Direction</h3>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Few Proven Solutions</h3>
+                </div>
+            </div>
+            
+            <div class="section-header" style="margin-top: 40px;">
+                <h2>You need practical support, not guesswork.</h2>
+                <p>You need expert guidance, not generic advice. BSP provides a structured, supported path forward. This is especially true if you operate a small or home-based business or want to better understand how business tax deductions work.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section - Two column layout with image -->
+    <section class="solution-section" id="solution">
+        <div class="solution-content">
+            <div class="solution-text">
+                <h2>The Business Support Package is a service anyone can use.</h2>
+                <p>It is designed to help individuals who operate, are considering operating, or simply want to understand the rules of a small or home-based business.</p>
+                
+                <div class="solution-features">
+                    <div class="solution-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Clear, step-by-step support for operating a compliant home-based business</span>
+                    </div>
+                    <div class="solution-feature">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Expert guidance that helps you reduce your taxes to the legal minimum</span>
+                    </div>
+                    <div class="solution-feature">
+                        <i class="fas fa-tags"></i>
+                        <span>Access to a powerful consumer discount network</span>
+                    </div>
+                    <div class="solution-feature">
+                        <i class="fas fa-gavel"></i>
+                        <div class="text">
+                            <span>Personal & Business legal support at a discount</span>
+                        </div>
+                    </div>
+                    <div class="solution-feature">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <span>Financial support tools to help you strengthen your financial position</span>
+                    </div>
+                    <div class="solution-feature">
+                        <i class="fas fa-handshake"></i>
+                        <span>Optional enrollment as an affiliate to earn referral fees</span>
+                    </div>
+                </div>
+                
+                <p style="margin-top: 40px; font-size: 18px; font-weight: 600; color: var(--text-dark);">
+                    BSP gives everyday people access to knowledge and resources that are typically difficult or expensive to obtain.
+                </p>
+            </div>
+            <div class="solution-image">
+               <img src="/assets/Image 3.jpg" alt="Financial Planning">
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- What You Get Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>What You Get with Business Support Package</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Tax Guidance & Support</h3>
+                    </div>
+<p>Get personalized help from tax professionals who can help you understand which deductions
+you may qualify for—so you pay only what you truly owe and stay confidently compliant with
+IRS rules. Improve your cash flow with eligible deductions that can decrease your taxable
+income.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <h3>Business Legal Support</h3>
+                    </div>
+                    <p>Access free and discounted legal services for business related matters.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-toolbox"></i>
+                        </div>
+                        <h3>Business Tools & Resources</h3>
+
+                    </div>
+<p>CRM access, support materials, and structured systems to make your operations easier. These
+tools are available to customers who elect affiliate enrollment.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <h3>Consumer Discount Network</h3>
+
+                    </div>
+<p>Savings on food, travel, auto care, retail, wellness, entertainment, and more—helping you
+counter everyday inflation.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Personal Legal Support</h3>
+
+                    </div>
+<p>Protect what matters most without the high cost. Get consultations, document help, and ongoing
+support from licensed attorneys at guaranteed discounted rates.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Affiliate Enrollment (Optional)</h3>
+
+                    </div>
+<p>If you choose, you may enroll as an affiliate and receive referral fees when others purchase PYF
+products through your referral.
+Affiliate enrollment is optional. If you choose to enroll, it is provided at no additional cost.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Now Section -->
+    <section class="urgency-section" id="urgency">
+        <div class="urgency-content">
+            <h2>Every Year You Wait Could Mean</h2>
+            
+            <div class="urgency-grid">
+                <div class="urgency-item">
+                    <i class="fas fa-file-invoice"></i>
+                    <h4>Missed Deductions</h4>
+                </div>
+                <div class="urgency-item">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h4>Missed Tax-Saving Opportunities</h4>
+                </div>
+                <div class="urgency-item">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h4>Paying More Than Legally Necessary</h4>
+                </div>
+                <div class="urgency-item">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Higher Household Expenses</h4>
+                </div>
+                <div class="urgency-item">
+                    <i class="fas fa-question"></i>
+                    <h4>Continued Uncertainty</h4>
+                </div>
+                <div class="urgency-item">
+                    <i class="fa-brands fa-affiliatetheme"></i>
+                    <h4>Delayed Affiliate Participation</h4>
+                   
+                </div>
+            </div>
+
+            <div class="urgency-closing">
+                <p>BSP helps you take control of your financial path starting today.</p>
+                <p style="font-size: 24px; margin-top: 10px;"><strong>Not someday — today.</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section - Two column layout with image -->
+    <section class="pricing-section" id="pricing">
+        <div class="pricing-container">
+            <div class="pricing-image">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Business Support Package Pricing">
+            </div>
+            <div class="pricing-content">
+                <div class="pricing-header">
+                    <h2>Business Support Package</h2>
+                </div>
+
+                <div class="price-display">
+                    <div class="price-amount">$149.99</div>
+                    <div class="price-period">Monthly</div>
+                </div>
+                <p>Your Package includes:</p>
+
+                <ul class="features-list">
+                    <li><i class="fas fa-check-circle"></i> Tax guidance</li>
+                    <li><i class="fas fa-check-circle"></i> Legal support</li>
+                    <li><i class="fas fa-check-circle"></i> Consumer discount platform</li>
+                    <li><i class="fas fa-check-circle"></i> Affiliate Tools and Resources (Optional)</li>
+                    <li><i class="fas fa-check-circle"></i> Community support</li>
+                    <li><i class="fas fa-check-circle"></i> Optional affiliate enrollment at no additional cost</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust-bar">
+        <div class="trust-bar-content">
+            <div class="trust-item">
+                <i class="fas fa-check"></i>
+                <span>No Long-Term Contracts</span>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-check"></i>
+                <span>No Hidden Fees</span>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-check"></i>
+                <span>Day One Access</span>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-check"></i>
+                <span>Tax Deductible Business Expense</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Standalone Stripe Pricing Table Section -->
+    <section class="stripe-section">
+        <div class="stripe-container">
+            <h2>Get Started Today</h2>
+            <p>Join customers who have taken control of their finances with our Business Support Package</p>
+            
+            <div class="stripe-pricing-container">
+                <stripe-pricing-table 
+                    pricing-table-id="prctbl_1Ssg0t2R63HKvO6XvMgqxwAa"
+                    publishable-key="pk_live_51Sdcyq2R63HKvO6XR6zGKK0LosjgVYVhtSO3UQulRU2b1WsOglHPIV069PsNQyFjKDHlazd31BMFef6oBKEJ85zv00i2piGv1h">
+                </stripe-pricing-table>
+            </div>
+            <!-- PYF affiliate opt-in note (added Dec 27, 2026). Matches the checkout dropdown "Join the free PYF Affiliate Program?" -->
+            <p class="pyf-affiliate-note" style="max-width:720px;margin:20px auto 0;font-size:14px;line-height:1.6;color:#3A3D3F;text-align:center;">
+                <strong>The PYF Affiliate Program is free.</strong> At checkout, choose <strong>Yes</strong> under &ldquo;Join the free PYF Affiliate Program?&rdquo; to earn referral fees by referring new subscribers to Pay Yourself First. No purchase or sales quotas are required.
+                Choosing Yes confirms you are 18 or older, agree to the <a href="https://payyourselffirst.com/affiliate-agreement.html" target="_blank" rel="noopener">Pay Yourself First Affiliate Program Operating Agreement</a>, and agree to be contacted by PYF by email and phone.
+                <a href="https://payyourselffirst.com/affiliate-plan.html" target="_blank" rel="noopener">Learn more</a>
+            </p>
+        </div>
+    </section>
+
+
+<script>
+(function () {
+  function trySetPricingTableClientRef() {
+    try {
+      if (!window.PostAffTracker) return false;
+      if (!PostAffTracker._cmanager || !PostAffTracker._getAccountId) return false;
+
+      var v = PostAffTracker._cmanager.getVisitorIdOrSaleCookieValue();
+      if (!v) return false;
+
+      var val = PostAffTracker._getAccountId() + v;
+
+      var el = document.querySelector('stripe-pricing-table');
+      if (!el) return false;
+
+      el.setAttribute('client-reference-id', val);
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  var startAt = Date.now();
+  var t = setInterval(function () {
+    if (trySetPricingTableClientRef() || (Date.now() - startAt) > 8000) {
+      clearInterval(t);
+    }
+  }, 200);
+})();
+</script>
+
+
+    
+
+    <!-- Business Support Package Value Comparison Section -->
+    <section class="value-comparison-section" id="value-comparison">
+        <div class="container">
+            <div class="section-header">
+                <h2>Business Support Package Value Comparison</h2>
+            </div>
+            
+            <div class="value-comparison-container">
+                <!-- Desktop Table -->
+                <table class="value-comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Service / Benefit</th>
+                            <th>Typical Monthly Market Cost</th>
+                            <th>Included with PYF</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Tax Savings (Typical Range)</td>
+                            <td>$250–$833</td>
+                            <td><i class="fas fa-check-circle check-mark"></i> <span class="savings-note">Savings Potential*</span></td>
+                        </tr>
+                        <tr>
+                            <td>Consumer Discount Savings</td>
+                            <td>$50–$208</td>
+                            <td><i class="fas fa-check-circle check-mark"></i> <span class="savings-note">Included Savings Potential*</span></td>
+                        </tr>
+                        <tr>
+                            <td>Business Training & Coaching</td>
+                            <td>$1,500–$4,500</td>
+                            <td><i class="fas fa-check-circle check-mark"></i> Included</td>
+                        </tr>
+                        <tr>
+                            <td>CPA Support</td>
+                            <td>$239</td>
+                            <td><i class="fas fa-check-circle check-mark"></i> Included</td>
+                        </tr>
+                        <tr>
+                            <td>Business Legal Services</td>
+                            <td>$169</td>
+                            <td><i class="fas fa-check-circle check-mark"></i> Included</td>
+                        </tr>
+                        <tr>
+                            <td>Discount Platform Access</td>
+                            <td>$50</td>
+                            <td><i class="fas fa-check-circle check-mark"></i> Included</td>
+                        </tr>
+                        <tr>
+                            <td>Community Access</td>
+                            <td>$100–$300</td>
+                            <td><i class="fas fa-check-circle check-mark"></i> Included</td>
+                        </tr>
+                        <tr class="total-value-row">
+                            <td>Total Monthly Market Value + Savings:</td>
+                            <td colspan="2"><span class="highlight">$5,358–$16,020 per month</span></td>
+                        </tr>
+                        <tr class="your-cost-row">
+                            <td>Your Investment:</td>
+                            <td colspan="2"><span class="highlight">$149.99 per month</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <!-- Mobile Cards - Improved with all text included -->
+                <div class="value-comparison-cards">
+                    <div class="value-card">
+                        <div class="value-card-header">
+                            <div class="value-card-title">Tax Savings (Typical Range)</div>
+                            <div class="value-card-market-price">$250–$833/month</div>
+                        </div>
+                        <div class="value-card-included">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Included with PYF</span>
+                        </div>
+                        <div class="value-card-note">Savings Potential*</div>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-card-header">
+                            <div class="value-card-title">Consumer Discount Savings</div>
+                            <div class="value-card-market-price">$50–$208/month</div>
+                        </div>
+                        <div class="value-card-included">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Included with PYF</span>
+                        </div>
+                        <div class="value-card-note">Included Savings Potential*</div>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-card-header">
+                            <div class="value-card-title">Business Training & Coaching</div>
+                            <div class="value-card-market-price">$1,500–$4,500/month</div>
+                        </div>
+                        <div class="value-card-included">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Included with PYF</span>
+                        </div>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-card-header">
+                            <div class="value-card-title">CPA Support</div>
+                            <div class="value-card-market-price">$239/month</div>
+                        </div>
+                        <div class="value-card-included">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Included with PYF</span>
+                        </div>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-card-header">
+                            <div class="value-card-title">Business Legal Services</div>
+                            <div class="value-card-market-price">$169/month</div>
+                        </div>
+                        <div class="value-card-included">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Included with PYF</span>
+                        </div>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-card-header">
+                            <div class="value-card-title">Discount Platform Access</div>
+                            <div class="value-card-market-price">$50/month</div>
+                        </div>
+                        <div class="value-card-included">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Included with PYF</span>
+                        </div>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-card-header">
+                            <div class="value-card-title">Community Access</div>
+                            <div class="value-card-market-price">$100–$300/month</div>
+                        </div>
+                        <div class="value-card-included">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Included with PYF</span>
+                        </div>
+                    </div>
+                    
+                    <div class="value-card-total">
+                        <div class="value-card-total-title">Total Monthly Market Value + Savings:</div>
+                        <div class="value-card-highlight">$5,358–$16,020 per month</div>
+                    </div>
+                    
+                    <div class="value-card-your-cost">
+                        <div class="value-card-your-cost-title">Your Investment:</div>
+                        <div class="value-card-highlight">$149.99 per month</div>
+                    </div>
+                </div>
+                
+                <div class="value-footnotes">
+                    <p>*Savings vary based on individual spending habits, use of the platform, and legitimate qualification for deductible expenses.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Cards Section - Two column layout - FIXED for mobile -->
+    <section class="product-cards-section" id="products">
+        <div class="product-cards-container">
+            <div class="product-cards-intro">
+                <h2>PYF Product Suite</h2>
+                <p>Discover our comprehensive range of products designed to help you save money, protect your assets, and build financial strength. From consumer discounts to comprehensive healthcare discounts, we have solutions for every need.</p>
+                <p>Each product is designed to work independently or together, giving you the flexibility to choose what's right for your situation.</p>
+            </div>
+            <div class="product-cards-image">
+                <img src="https://static.vecteezy.com/system/resources/previews/059/516/227/large_2x/smiling-woman-with-glasses-stands-front-of-wall-covered-colorful-sticky-notes-exuding-free-photo.jpeg" alt="Financial Planning">
+            </div>
+            
+            <!-- Featured Product Card (Business Support Package) - Center aligned text -->
+            <div class="featured-product-card">
+                <div class="featured-badge">MOST POPULAR</div>
+                <div class="featured-product-content">
+                    <div class="product-info">
+                        <h2 class="product-title">Business Support Package</h2>
+                        <div class="product-subtitle">Tax, legal, and business support</div>
+                        <p class="product-description">Reduce your taxes, protect your assets, and build financial strength. Includes consumer discounts, business tools, and optional affiliate enrollment.</p>
+                        <div class="product-price">$149.99<span>/month</span></div>
+                        <button class="product-cta" onclick="window.location.href='#pricing'">
+                            <i class="fas fa-rocket"></i> Get Business Support Package
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+<!-- Standard Product Cards -->
+<div class="standard-product-cards">
+
+  <!-- Purchase Power Card -->
+  <div class="standard-product-card">
+    <h3>Purchase Power</h3>
+    <div class="product-subtitle">Consumer discount savings platform</div>
+    <p class="product-description">Save on what you already buy—from groceries to getaways—without sacrificing quality.</p>
+    <div class="product-price">$9.95<span>/month</span></div>
+
+    <!-- hidden PAP anchor (ID je dôležité pre writeCookieToLink) -->
+    <a id="stripe_pp" href="https://buy.stripe.com/6oU9AM2kidt5dm43hKcIE06" style="display:none"></a>
+
+    <button class="product-cta" type="button" data-stripe-anchor="stripe_pp">
+      <i class="fas fa-shopping-cart"></i> Get Purchase Power
+    </button>
+  </div>
+
+  <!-- Dental Power Card -->
+  <div class="standard-product-card">
+    <h3>Dental Power</h3>
+    <div class="product-subtitle">Affordable dental care</div>
+    <p class="product-description">Dental Power gives you comprehensive dental savings, vision care discounts, hearing services, and prescription savings—all in one service. Dental Power includes Purchase Power.</p>
+    <div class="product-price">$16.95<span>/month</span></div>
+
+    <a id="stripe_dp" href="https://buy.stripe.com/8x25kwgb80Gjgyg3hKcIE05" style="display:none"></a>
+
+    <button class="product-cta" type="button" data-stripe-anchor="stripe_dp">
+      <i class="fas fa-tooth"></i> Get Dental Power
+    </button>
+  </div>
+
+  <!-- Doctor Power Card -->
+  <div class="standard-product-card">
+    <h3>Doctor Power</h3>
+    <div class="product-subtitle">Reduced healthcare costs</div>
+    <p class="product-description">Doctor Power gives you 24/7 telemedicine, dental savings, wellness discounts, and family legal support—all in one comprehensive service. Doctor Power includes Dental Power and Purchase Power.</p>
+    <div class="product-price">$24.95<span>/month</span></div>
+
+    <a id="stripe_docp" href="https://buy.stripe.com/aFacMY9MK4Wz4Py9G8cIE04" style="display:none"></a>
+
+    <button class="product-cta" type="button" data-stripe-anchor="stripe_docp">
+      <i class="fas fa-user-md"></i> Get Doctor Power
+    </button>
+  </div>
+
+</div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+               
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-question-text">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Can I use BSP without starting a business?</span>
+                        </span>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes. Many services apply whether or not you operate a business. However, certain tax benefits require legitimate business activity. You should consult a tax professional for guidance specific to your situation.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-question-text">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Do I need to enroll as an affiliate?</span>
+                        </span>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No. You may purchase BSP standalone with no affiliate enrollment.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-question-text">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Does enrolling as an affiliate cost anything?</span>
+                        </span>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No. Affiliate enrollment is optional. If you choose to enroll, it is provided at no additional cost.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-question-text">
+                            <i class="fas fa-question-circle"></i>
+                            <span>What do affiliates earn?</span>
+                        </span>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Affiliates may receive referral fees when others purchase PYF products through their referral. Referral fee details are described in the affiliate materials you receive after enrollment.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-question-text">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Are earnings guaranteed?</span>
+                        </span>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No. Referral fees depend solely on your personal activity and results vary.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-question-text">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Is BSP a business opportunity?</span>
+                        </span>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No. BSP is a service product. Affiliate enrollment is optional and provided for customers who choose to share PYF services.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar 2 -->
+    <section class="trust-bar-2">
+        <div class="trust-bar-2-content">
+            <div class="trust-item-2">
+                <i class="fas fa-lock"></i>
+                <span>Secure Payment</span>
+            </div>
+            <div class="trust-item-2">
+                <i class="fas fa-certificate"></i>
+                <span>Licensed Providers</span>
+            </div>
+            <div class="trust-item-2">
+                <i class="fas fa-user-tie"></i>
+                <span>PYF Administrator</span>
+            </div>
+            <div class="trust-item-2">
+                <i class="fas fa-headset"></i>
+                <span>Customer Support</span>
+            </div>
+            <div class="trust-item-2">
+                <i class="fas fa-handshake"></i>
+                <span>Optional Affiliate Enrollment</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section">
+        <div class="final-cta-content">
+            <h2>Take Control of Your Taxes. Strengthen Your Finances. Move Forward with Confidence.</h2>
+
+            <div class="final-ctas">
+                <button class="cta-btn-large" onclick="window.location.href='#pricing'">
+                    <i class="fas fa-rocket"></i>
+                    <span>Get Started</span>
+                </button>
+                <button class="cta-btn-large"
+        onclick="window.location.href='https://payyourselffirst.postaffiliatepro.com/affiliates/signup.php#SignupForm'"
+        style="background: white; color: var(--primary);">
+    <i class="fas fa-handshake"></i>
+    <span>Become An Affiliate</span>
+</button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="assets/PYF Logo_280 x 90.png" alt="Business Support Package">
+            </div>
+
+            <div class="footer-disclosure">
+                <h3>Service Provider Disclosure</h3>
+                <p>Pay Yourself First (PYF) is the administrator of the Business Support Package program. PYF does not directly provide tax, legal, financial, or discount services. All services included with the Business Support Package are delivered by independent third-party providers. Access to these services is subject to the terms, conditions, and availability of each provider.</p>
+                <p>PYF's role is limited to program administration, customer support, and facilitating access to participating service partners.</p>
+
+                <h3>Earnings Disclaimer</h3>
+                <p>Referral fee earnings are not guaranteed and vary based on individual effort and market conditions. Past results do not guarantee future performance. This is not an employment or guaranteed income opportunity.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+
+               <a href="terms-of-service.html" target="_blank" rel="noopener noreferrer">Terms of Service</a>
+
+<a href="disclaimer.html" target="_blank" rel="noopener noreferrer">Disclaimer</a>
+
+                <a href="mailto:info@payyourselffirst.com">Contact Us</a>
+            </div>
+
+            <div class="copyright">
+  <p>© <span id="year"></span> Pay Yourself First, Inc. | All Rights Reserved</p>
+</div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const answer = question.nextElementSibling;
+                const isActive = item.classList.contains('active');
+                
+                // Close all FAQs
+                document.querySelectorAll('.faq-item').forEach(faq => {
+                    faq.classList.remove('active');
+                    faq.querySelector('.faq-answer').classList.remove('active');
+                });
+                
+                // Open clicked FAQ if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                    answer.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Remove scroll effect since header is not fixed
+    </script>
+
+<!-- PostAffiliatePro tracking -->
+<script id="pap_x2s6df8d" src="https://payyourselffirst.postaffiliatepro.com/scripts/ojyfma"></script>
+
+<script>
+(function () {
+  var papReady = false;
+
+  function initPapAndRewriteLinks() {
+    try {
+      if (!window.PostAffTracker) return false;
+
+      // 1) track (ako v KB)
+      PostAffTracker.setAccountId('default1'); // <-- ak máš iný Account_ID, zmeň to
+      PostAffTracker.track();
+
+      // 2) dopíš client_reference_id do Payment Link URL (ako v KB)
+      PostAffTracker.writeCookieToLink('stripe_pp', 'client_reference_id');
+      PostAffTracker.writeCookieToLink('stripe_dp', 'client_reference_id');
+      PostAffTracker.writeCookieToLink('stripe_docp', 'client_reference_id');
+
+      papReady = true;
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  // Klik handler pre buttony – otvorí už prepísaný anchor
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('button[data-stripe-anchor]');
+    if (!btn) return;
+
+    // Ak PAP ešte nestihol prepísať linky, skús ho inicializovať hneď teraz
+    if (!papReady) initPapAndRewriteLinks();
+
+    var anchorId = btn.getAttribute('data-stripe-anchor');
+    var a = document.getElementById(anchorId);
+    if (!a || !a.href) return;
+
+    window.open(a.href, '_blank', 'noopener');
+  });
+
+  // Inicializácia po načítaní (plus polling pre prípad, že PAP sa načíta neskôr)
+  function start() {
+    var startAt = Date.now();
+    var t = setInterval(function () {
+      if (initPapAndRewriteLinks() || (Date.now() - startAt) > 8000) {
+        clearInterval(t);
+      }
+    }, 200);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
+  }
+})();
+</script>
+
+
+
+</body>
+</html>
